@@ -1,0 +1,47 @@
+# ============================================================
+# STYLEK — Netlify configuration
+# ============================================================
+
+[build]
+  publish = "."
+  # موقع ثابت بدون خطوة بناء
+  command = ""
+
+# روابط نظيفة: /customers بدل /customers.html
+[[redirects]]
+  from = "/customers"
+  to = "/customers.html"
+  status = 200
+[[redirects]]
+  from = "/merchants"
+  to = "/merchants.html"
+  status = 200
+[[redirects]]
+  from = "/how-it-works"
+  to = "/how-it-works.html"
+  status = 200
+[[redirects]]
+  from = "/about"
+  to = "/about.html"
+  status = 200
+[[redirects]]
+  from = "/contact"
+  to = "/contact.html"
+  status = 200
+[[redirects]]
+  from = "/privacy-policy"
+  to = "/privacy-policy.html"
+  status = 200
+[[redirects]]
+  from = "/terms"
+  to = "/terms.html"
+  status = 200
+
+# رؤوس أمان أساسية
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(), microphone=(), camera=()"

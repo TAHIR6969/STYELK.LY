@@ -1,0 +1,8 @@
+# STYLEK — robots.txt
+# يسمح لكل محركات البحث بفهرسة الموقع.
+
+User-agent: *
+Allow: /
+
+# خريطة الموقع — غيّر الدومين عند الربط
+Sitemap: https://stylek.ly/sitemap.xml

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 220" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Night city skyline">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A1330" stop-opacity="0"/><stop offset="1" stop-color="#070d24"/></linearGradient>
+    <linearGradient id="bld" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16235a"/><stop offset="1" stop-color="#0c1640"/></linearGradient>
+  </defs>
+  <rect width="1440" height="220" fill="url(#sky)"/>
+  <g fill="url(#bld)">
+    <rect x="40" y="120" width="70" height="100"/><rect x="120" y="90" width="54" height="130"/>
+    <rect x="186" y="140" width="60" height="80"/><rect x="260" y="70" width="46" height="150"/>
+    <path d="M320 120 h60 v100 h-60z M335 120 l15-22 15 22"/><rect x="398" y="150" width="70" height="70"/>
+    <rect x="486" y="100" width="50" height="120"/><rect x="548" y="135" width="64" height="85"/>
+    <rect x="628" y="60" width="44" height="160"/><rect x="690" y="110" width="74" height="110"/>
+    <rect x="784" y="145" width="58" height="75"/><rect x="858" y="95" width="48" height="125"/>
+    <rect x="920" y="125" width="68" height="95"/><path d="M1004 130 h54 v90 h-54z M1031 110 v20"/>
+    <rect x="1078" y="80" width="50" height="140"/><rect x="1142" y="140" width="62" height="80"/>
+    <rect x="1218" y="105" width="56" height="115"/><rect x="1288" y="150" width="60" height="70"/><rect x="1362" y="120" width="50" height="100"/>
+  </g>
+  <g fill="#C9A24B" opacity=".85">
+    <rect x="134" y="104" width="6" height="8"/><rect x="150" y="120" width="6" height="8"/><rect x="276" y="86" width="6" height="9"/>
+    <rect x="506" y="116" width="6" height="8"/><rect x="642" y="78" width="6" height="9"/><rect x="710" y="128" width="6" height="8"/>
+    <rect x="874" y="112" width="6" height="8"/><rect x="1094" y="98" width="6" height="9"/><rect x="1234" y="122" width="6" height="8"/>
+  </g>
+  <g fill="#6f86d6" opacity=".7">
+    <rect x="138" y="120" width="6" height="8"/><rect x="288" y="110" width="6" height="8"/><rect x="514" y="140" width="6" height="8"/>
+    <rect x="700" y="150" width="6" height="8"/><rect x="884" y="140" width="6" height="8"/><rect x="1100" y="130" width="6" height="8"/>
+  </g>
+  <path d="M1290 44 a26 26 0 1 0 24 34 a20 20 0 1 1 -24 -34z" fill="#C9A24B" opacity=".9"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="A local storefront">
+  <defs><linearGradient id="s1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EEF2FB"/><stop offset="1" stop-color="#E3E9F7"/></linearGradient></defs>
+  <rect width="400" height="260" fill="url(#s1)"/>
+  <rect x="70" y="206" width="260" height="10" rx="5" fill="#d4dcf0"/>
+  <rect x="110" y="92" width="180" height="116" rx="12" fill="#fff" stroke="#E2E7F4"/>
+  <path d="M104 92 L200 58 L296 92 Z" fill="#16306f"/>
+  <rect x="120" y="98" width="160" height="20" rx="6" fill="#2D5BE3"/>
+  <rect x="150" y="103" width="100" height="10" rx="5" fill="#fff" opacity=".9"/>
+  <rect x="128" y="132" width="48" height="60" rx="8" fill="#F4F7FE" stroke="#E2E7F4"/>
+  <rect x="224" y="132" width="48" height="60" rx="8" fill="#F4F7FE" stroke="#E2E7F4"/>
+  <rect x="184" y="150" width="32" height="58" rx="6" fill="#16306f"/>
+  <circle cx="208" cy="180" r="3" fill="#C9A24B"/>
+  <circle cx="152" cy="150" r="10" fill="#C9A24B" opacity=".5"/>
+  <circle cx="248" cy="150" r="10" fill="#2D5BE3" opacity=".5"/>
+  <g transform="translate(300,70)"><circle r="20" fill="#C9A24B"/><path d="M-8 0 L-2 6 L9 -7" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

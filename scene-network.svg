@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="One platform connecting everyone">
+  <defs><linearGradient id="n1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16235a"/><stop offset="1" stop-color="#0A1330"/></linearGradient></defs>
+  <rect width="400" height="260" fill="url(#n1)"/>
+  <line x1="80" y1="130" x2="200" y2="70" stroke="#C9A24B" stroke-width="2.5" stroke-dasharray="5 7"/>
+  <line x1="200" y1="70" x2="320" y2="130" stroke="#C9A24B" stroke-width="2.5" stroke-dasharray="5 7"/>
+  <line x1="80" y1="130" x2="200" y2="200" stroke="#2D5BE3" stroke-width="2.5" stroke-dasharray="5 7"/>
+  <line x1="320" y1="130" x2="200" y2="200" stroke="#2D5BE3" stroke-width="2.5" stroke-dasharray="5 7"/>
+  <g fill="#fff"><circle cx="200" cy="70" r="34" fill="#2D5BE3"/><circle cx="80" cy="130" r="30" fill="#1B3B8B"/><circle cx="320" cy="130" r="30" fill="#1B3B8B"/><circle cx="200" cy="200" r="34" fill="#C9A24B"/></g>
+  <g stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(200,70)"><circle cy="-6" r="6"/><path d="M-11 12 a11 11 0 0 1 22 0"/></g>
+    <g transform="translate(80,130)"><path d="M-12 -3 l3 -9 h18 l3 9"/><path d="M-12 -3 v12 h24 v-12"/></g>
+    <g transform="translate(320,130)"><rect x="-12" y="-7" width="16" height="14" rx="2"/><path d="M4 -2 h6 l4 4 v5 h-10z"/></g>
+    <g transform="translate(200,200)"><path d="M-9 -8 l8 8 -8 8"/><path d="M9 -8 l-8 8 8 8"/></g>
+  </g>
+</svg>

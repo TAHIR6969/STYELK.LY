@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="An organized shopping experience">
+  <defs><linearGradient id="h1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EEF2FB"/><stop offset="1" stop-color="#E3E9F7"/></linearGradient></defs>
+  <rect width="400" height="260" fill="url(#h1)"/>
+  <circle cx="90" cy="80" r="40" fill="#fff" opacity=".6"/>
+  <g transform="translate(150,70)">
+    <path d="M0 30 L14 30 L34 150 H150 L168 60 H40" fill="none" stroke="#16306f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="56" cy="172" r="13" fill="#2D5BE3"/><circle cx="134" cy="172" r="13" fill="#2D5BE3"/>
+    <rect x="58" y="74" width="92" height="20" rx="6" fill="#C9A24B" opacity=".85"/>
+    <rect x="64" y="100" width="80" height="16" rx="6" fill="#2D5BE3" opacity=".75"/>
+  </g>
+  <g transform="translate(250,46)"><rect width="60" height="40" rx="8" fill="#16306f"/><path d="M14 20 l8 8 16 -18" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

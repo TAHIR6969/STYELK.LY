@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 90" role="img" aria-label="Delivery scooter">
+  <g fill="none" stroke="#C9A24B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="30" cy="66" r="14"/><circle cx="92" cy="66" r="14"/>
+    <path d="M30 66 L52 40 H70"/><path d="M52 40 L66 66 H78"/>
+    <rect x="70" y="26" width="22" height="18" rx="3" fill="#2D5BE3" stroke="#2D5BE3"/>
+    <path d="M92 66 L84 44 H72"/>
+  </g>
+</svg>
